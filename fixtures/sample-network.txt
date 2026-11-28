@@ -1,0 +1,11 @@
+# SYNTHETIC network-capture summary — one request/connection per line.
+# Not real traffic. For testing PhoneSeeker's network checks.
+10:20:01 GET https://api.example.com/v1/profile 200
+10:20:02 GET http://cdn.example.com/assets/logo.png 200
+10:20:03 POST http://api.example.com/v1/login?password=hunter2secret! 200
+10:20:04 GET https://www.google-analytics.com/collect?v=1 200
+10:20:05 GET https://graph.facebook.com/v18.0/me 200
+10:20:06 CONNECT 203.0.113.45:8443
+10:20:07 GET https://api.example.com/v1/search?q=test&api_key=AKIAIOSFODNN7EXAMPLEKEY 200
+10:20:08 WebView loading http://example.com/welcome
+10:20:09 WebView setJavaScriptEnabled true, addJavascriptInterface bridge

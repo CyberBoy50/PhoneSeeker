@@ -1,0 +1,13 @@
+11-28 10:15:02.123  1234  1234 D MyApp: user signed in: alice@example.com
+11-28 10:15:03.400  1234  1234 D MyApp: location update: 31.5204, 74.3587
+11-28 10:15:04.001  1234  1234 I MyApp: fetching http://api.example.com/v1/profile
+11-28 10:15:04.050  1234  1234 D MyApp: Authorization: Bearer abcdefgh1234567890tokenvalue
+11-28 10:15:05.200  1234  1234 D MyApp: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U
+11-28 10:15:06.777  1234  1234 D MyApp: api_key=AKIAIOSFODNN7EXAMPLEKEY
+11-28 10:15:07.100  1234  1234 D MyApp: password=hunter2secret!
+11-28 10:15:08.300  1234  1234 W MyApp: requesting location updates via FusedLocation
+11-28 10:15:09.000  1234  1234 E AndroidRuntime: FATAL EXCEPTION: main
+11-28 10:15:09.010  1234  1234 E AndroidRuntime: java.lang.NullPointerException at com.example.app.MainActivity.onCreate
+11-28 10:15:10.500  1234  1234 D MyApp: opening database /data/data/com.example.app/databases/users.db
+11-28 10:15:11.000  1234  1234 D MyApp: normal heartbeat ok
+11-28 10:15:12.000  1234  1234 D MyApp: imei is 490154203237518 for this device
